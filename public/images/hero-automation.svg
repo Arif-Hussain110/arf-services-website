@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="420" viewBox="0 0 640 420" fill="none">
+<rect width="640" height="420" rx="28" fill="#F3F8FF"/>
+<rect x="28" y="28" width="584" height="364" rx="24" fill="white" stroke="#D8E5F5"/>
+<rect x="56" y="56" width="220" height="128" rx="20" fill="#0D6EFD" opacity="0.12"/>
+<rect x="72" y="74" width="104" height="12" rx="6" fill="#0D6EFD"/>
+<rect x="72" y="102" width="164" height="12" rx="6" fill="#8CB6FF"/>
+<rect x="72" y="130" width="146" height="12" rx="6" fill="#8CB6FF"/>
+<circle cx="120" cy="238" r="42" fill="#0D6EFD" opacity="0.15"/>
+<circle cx="120" cy="238" r="22" fill="#0D6EFD"/>
+<rect x="195" y="221" width="122" height="34" rx="10" fill="#EAF3FF" stroke="#C5DAFF"/>
+<rect x="212" y="232" width="88" height="12" rx="6" fill="#0D6EFD"/>
+<rect x="355" y="74" width="220" height="112" rx="20" fill="#14B8A6" opacity="0.12"/>
+<rect x="374" y="90" width="110" height="12" rx="6" fill="#14B8A6"/>
+<rect x="374" y="118" width="160" height="12" rx="6" fill="#6EE7D8"/>
+<rect x="374" y="146" width="140" height="12" rx="6" fill="#6EE7D8"/>
+<path d="M364 238C364 202.654 392.654 174 428 174H526C561.346 174 590 202.654 590 238V300H364V238Z" fill="#0B1220" opacity="0.9"/>
+<rect x="392" y="202" width="170" height="12" rx="6" fill="#7DD3FC"/>
+<rect x="392" y="226" width="142" height="10" rx="5" fill="#BBF7D0"/>
+<rect x="392" y="248" width="120" height="10" rx="5" fill="#FDE68A"/>
+<rect x="392" y="270" width="98" height="10" rx="5" fill="#FCA5A5"/>
+<path d="M162 238H196" stroke="#0D6EFD" stroke-width="8" stroke-linecap="round"/>
+<path d="M317 238H348" stroke="#0D6EFD" stroke-width="8" stroke-linecap="round"/>
+<path d="M276 120H355" stroke="#14B8A6" stroke-width="8" stroke-linecap="round" stroke-dasharray="10 10"/>
+<circle cx="276" cy="120" r="12" fill="#14B8A6"/>
+<circle cx="355" cy="120" r="12" fill="#14B8A6"/>
+<text x="75" y="320" fill="#21304B" font-family="Arial, sans-serif" font-size="18" font-weight="700">Field devices</text>
+<text x="230" y="320" fill="#21304B" font-family="Arial, sans-serif" font-size="18" font-weight="700">Drives & Control</text>
+<text x="410" y="320" fill="#21304B" font-family="Arial, sans-serif" font-size="18" font-weight="700">Monitoring & Data</text>
+</svg>
